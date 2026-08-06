@@ -8,8 +8,15 @@ As of 03/31/2026, the API has not been officially documented and used internally
 
 ## Installation & setup
 
-1. `git clone` this repo and run `uv sync`.
-2. `git clone` `imaq-config` repo in the root folder of this repo.
+1. `git clone` this repo to `~/Projects/`:
+  
+    ```bash
+    cd ~/Projects/
+    git clone --recurse-submodules https://github.com/SinclairQuantumLab/multivisor-to-influxdb.git 
+    ```
+    
+    > **NOTE**: the `--recurse-submodules` option clones [`imaq-secret`](https://github.com/SinclairQuantumLab/imaq-secret.git) repo for the credential to access to our InfluxDB together at the right location in this repo.
+
 3. (Optional) To manage the main app with `supervisor`, set `supervisor/sensorpush-to-influxdb.conf` file accordingly and move it to teh `supervisor`'s `conf.d` folder.
 
 
